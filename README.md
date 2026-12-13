@@ -1,3 +1,7 @@
+![DarkHeartLabs — Documentation for the living, literature for the haunted.](banner.webp)
+
+![The DarkHeartLabs palette — Foundation, Raven indigo, Channel, Foam, Brass, Heart ruby, Link gold.](palette-strip.webp)
+
 # Jennifer · Dark Heart Labs
 
 **Practical technology support · Selected software projects · Conservation interests**
