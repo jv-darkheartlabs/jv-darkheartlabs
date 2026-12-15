@@ -6,7 +6,7 @@
 
 **DarkHeartLabs has moved to GitLab.** This GitHub account stays open, but the work lives at **[gitlab.com/darkheartlabs](https://gitlab.com/darkheartlabs)** now — repositories, demos, and current projects.
 
-Senior technical writer & creative writer. Documentation for the living, literature for the haunted. Writing a five-volume literary-supernatural series.
+UI/UX developer + creative writer. Documentation for the living, literature for the haunted. Writing a five-volume literary-supernatural series.
 
 - **Code:** [gitlab.com/darkheartlabs](https://gitlab.com/darkheartlabs)
 - **Site:** [darkheartlabs.technology](https://darkheartlabs.technology)
