@@ -1,14 +1,53 @@
-![DarkHeartLabs — Documentation for the living, literature for the haunted.](banner.webp)
+<img src="assets/banner.webp" alt="DarkHeartLabs banner: a nautical mark in gold and deep sea colors over a dark tide" width="880">
 
-![The DarkHeartLabs palette — Foundation, Raven indigo, Channel, Foam, Brass, Heart ruby, Link gold.](palette-strip.webp)
+<img src="assets/palette-strip.webp" alt="Sea-dusk palette strip: deep sea navy, violet, brass, and ruby" width="880">
 
-# Jennifer · DarkHeartLabs
+# DarkHeartLabs, by Jennifer
 
-**DarkHeartLabs has moved to GitLab.** This GitHub account stays open, but the work lives at **[gitlab.com/darkheartlabs](https://gitlab.com/darkheartlabs)** now — repositories, demos, and current projects.
+**UI/UX developer + creative writer**
 
-UI/UX developer + creative writer. Documentation for the living, literature for the haunted. Writing a five-volume literary-supernatural series.
+Interfaces for the living, literature for the haunted.
 
-- **Code:** [gitlab.com/darkheartlabs](https://gitlab.com/darkheartlabs)
-- **Site:** [darkheartlabs.technology](https://darkheartlabs.technology)
+Currently available for remote UI/UX development and design work.
 
-Words // code // the dark tide.
+[Site](https://darkheartlabs.technology) · [GitLab](https://gitlab.com/darkheartlabs) · [Essays](https://dev.to/jvdarkheartlabs) · [The Letter](https://darkheartlabs.beehiiv.com) · [Contact](https://darkheartlabs.technology/contact/)
+
+<img src="assets/stats.svg" alt="Body of work counts: 289 essays, 341 verse, 2,113 reviews, 29 projects, 2,187 books shelved" width="880">
+
+<img src="assets/tide.svg" alt="Tide chart for 2026. The swell is writing output by month, essays, verse, and reviews from the site collections. The undertow line beneath is GitLab activity counts by month, counts only, no private repository content." width="880">
+
+## Projects
+
+<p><a href="https://accessibility-rails-components.onrender.com/"><img src="assets/project-accessibility-rails-components.svg" alt="Accessibility Rails Components: Interface components for Rails, engineered for the eyes actually reading them. Category: Lab. Live demo." width="430"></a>
+<a href="https://neuroshell.pages.dev/"><img src="assets/project-neuroshell.svg" alt="NeuroShell: A macOS terminal project with the documentation doing the guiding. Category: Software. Live demo." width="430"></a></p>
+<p><a href="https://darkheartlabs.technology/demos/what-works-for-us/"><img src="assets/project-what-works-for-us.svg" alt="What Works for Us: A two-person comparison tool for the life a couple is building: routines, intimacy, and long-term plans answered side by side instead of assumed. Category: Website. Live demo." width="430"></a>
+<a href="https://ask.darkheartlabs.technology/demo/"><img src="assets/project-ask.svg" alt="Ask: A proposal microsite built as a step-by-step selection flow. One question, asked properly, in stages. Category: Website. Live demo." width="430"></a></p>
+<p><a href="https://vector.darkheartlabs.technology/demo/"><img src="assets/project-vector.svg" alt="VECTOR: Coding architecture and workflow guidance, demonstrated interactively: the patterns, the order of operations, the reasoning between them. Category: Web app. Live demo." width="430"></a>
+<a href="https://dark-heart-access-lab.onrender.com/"><img src="assets/project-roles-and-permissions-lab.svg" alt="Roles and Permissions Lab: Fictional roles, simulated session expiry and revocation, and an audit observer watching it all. Category: Lab. Live demo." width="430"></a></p>
+
+Demo links only, by design: the source repositories are private, the work is public.
+
+## Recent writing
+
+<img src="assets/feed.svg" alt="Recent writing list: the six most recent essays and letters with dates" width="880">
+
+- 2026-12-22 · Letter · [Accessibility Is Not a Checklist](https://darkheartlabs.beehiiv.com/p/accessibility-is-not-a-checklist)
+- 2026-07-17 · Essay · [Documentation as Empathy](https://darkheartlabs.technology/p/documentation-as-empathy/)
+- 2026-06-29 · Essay · [Async-First Is an Accessibility Feature](https://darkheartlabs.technology/p/async-first-is-an-accessibility-feature/)
+- 2026-06-22 · Essay · [Sensory Load Is a System Resource](https://darkheartlabs.technology/p/sensory-load-is-a-system-resource/)
+- 2026-01-10 · Essay · [The Tyranny of the Default](https://darkheartlabs.technology/p/the-tyranny-of-the-default/)
+- 2026-01-02 · Essay · [Accessibility Is Not a Checklist](https://darkheartlabs.technology/p/accessibility-is-not-a-checklist/)
+
+## The second track
+
+Second track: public service. PST Law Enforcement Written Exam, 84.43%, December 2026, pass mark 70%. Bound for the Washington coast.
+
+Winston: a senior small-breed dog, the studio's supervisor, whose opinion of visitors is final.
+
+## Support
+
+If the work here is useful to you, the support door is Beacons: [Support the studio on Beacons](https://beacons.ai/darkheartlabs).
+
+Contact: [the site contact form](https://darkheartlabs.technology/contact/).
+
+<!-- Generated by the shared DarkHeartLabs profile generator from one data source. Sample render for review; not yet published. -->
